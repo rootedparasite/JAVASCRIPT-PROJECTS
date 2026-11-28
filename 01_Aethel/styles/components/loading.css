@@ -10,7 +10,9 @@
   background: var(--body-bg);
   color: var(--body-text);
   overflow: hidden;
-  transition: opacity 900ms ease, visibility 900ms ease;
+  transition:
+    opacity 900ms ease,
+    visibility 900ms ease;
 }
 
 .loading-screen.active {
