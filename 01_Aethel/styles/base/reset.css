@@ -36,14 +36,16 @@ button {
   font-family: var(--body-font);
 }
 
-button { cursor: pointer; }
+button {
+  cursor: pointer;
+}
 
 h1,
 h2,
 h3,
 h4,
 h5,
-h6 { 
+h6 {
   font-weight: 600;
   font-family: var(--heading-font);
 }
@@ -60,14 +62,42 @@ body {
   height: 600vh;
 }
 ::selection {
-  background-color: #52525B;
-  color: #FAFAFA;
+  background-color: #52525b;
+  color: #fafafa;
 }
 
-@media screen and (width <= 1440px) { html { font-size: 93.75%; } }
-@media screen and (width <= 1280px) { html { font-size: 87.5%; } }
-@media screen and (width <= 1080px) { html { font-size: 81.25%; } }
-@media screen and (width <= 768px) { html { font-size: 75%; } }
-@media screen and (width <= 576px) { html { font-size: 68.75%; } }
-@media screen and (width <= 480px) { html { font-size: 62.5%; } }
-@media screen and (width <= 360px) { html { font-size: 56.25%; } }
+@media screen and (width <= 1440px) {
+  html {
+    font-size: 93.75%;
+  }
+}
+@media screen and (width <= 1280px) {
+  html {
+    font-size: 87.5%;
+  }
+}
+@media screen and (width <= 1080px) {
+  html {
+    font-size: 81.25%;
+  }
+}
+@media screen and (width <= 768px) {
+  html {
+    font-size: 75%;
+  }
+}
+@media screen and (width <= 576px) {
+  html {
+    font-size: 68.75%;
+  }
+}
+@media screen and (width <= 480px) {
+  html {
+    font-size: 62.5%;
+  }
+}
+@media screen and (width <= 360px) {
+  html {
+    font-size: 56.25%;
+  }
+}
