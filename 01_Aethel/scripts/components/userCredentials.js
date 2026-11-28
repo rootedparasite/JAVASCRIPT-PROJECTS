@@ -35,7 +35,21 @@ const changeForm = (isLogin) => {
   }
 };
 
+const toggleUerCredentialForm = () => {
+  const buttonEl = document.querySelector(".bottom_change__formBtn");
+  if(!buttonEl) return;
+  changeForm(true);
+
+  buttonEl.addEventListener("click", () => {
+    if(buttonEl.classList.contains("active")) {
+      changeForm(false);
+    } else {
+      changeForm(true);
+    }
+  })
+};
+
 
 export const userCredentialManager = () => {
-
+  toggleUerCredentialForm();
 }

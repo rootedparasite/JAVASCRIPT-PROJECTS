@@ -60,6 +60,9 @@ body {
   color: var(--body-text);
   background-color: var(--body-bg);
   height: 600vh;
+  &.disable-scroll {
+    overflow: hidden;
+  }
 }
 ::selection {
   background-color: #52525b;

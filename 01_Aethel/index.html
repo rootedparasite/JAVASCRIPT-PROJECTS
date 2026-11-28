@@ -97,7 +97,7 @@
     <meta name="PerplexityBot" content="index, follow" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
   </head>
-  <body>
+  <body class="disable-scroll">
     <!--* LOADING SCREEN START HERE -->
     <div class="loading-screen">
     <div class="loading-screen__wrapper">
@@ -146,7 +146,7 @@
               <i class="ti ti-search"></i>
               <p class="name">Search</p>
             </button>
-            <button class="account-btn">
+            <button class="account-btn activateElementOnClick" data-open="userCredentials-container">
               <i class="ti ti-user-circle"></i>
               <p class="name">Account</p>
             </button>
@@ -204,8 +204,8 @@
     </header>
     <!--* HEADING END HERE -->
     <!--* USER CREDENTIALS CONTAINER START -->
-    <div class="userCredentials-container active">
-      <div class="userCredentials__wrapper center">
+    <div class="userCredentials-container deactivateElementOnClick" data-close="userCredentials-container">
+      <div class="userCredentials__wrapper center stopPropagation">
         <div class="userCredentials-banner__container">
           <div class="discount">
             <span><h2>15%</h2><strong>OFF</strong></span>
@@ -213,7 +213,7 @@
           </div>
         </div>
         <form class="userCredential-form">
-          <button class="close-userCredential__btn" type="button"><i class="ti ti-x"></i></button>
+          <button class="close-userCredential__btn deactivateElementOnClick" type="button" data-close="userCredentials-container"><i class="ti ti-x"></i></button>
           <div class="userCredential-headings__container">
             <h2 class="userCredential-logo">AETHEL</h2>
             <h4 class="userCredential-main__heading">Join the Inner Circle</h4>
@@ -238,7 +238,7 @@
               <p>Continue with Google</p>
             </button>
           </div>
-          <span class="userCredential-form__bottomLink"><p class="userCredential-bottom__headingtext">Already have an account?</p><button class="bottom_change__formBtn">Sign in</button></span>
+          <span class="userCredential-form__bottomLink"><p class="userCredential-bottom__headingtext">Already have an account?</p><button class="bottom_change__formBtn" type="button">Sign in</button></span>
         </form>
       </div>
     </div>

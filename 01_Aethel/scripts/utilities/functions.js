@@ -1,6 +1,6 @@
 //* This function enable or disable body scroll on requirement
-export const toggleBodyScroll = (isEnabled) => {
-  if (isEnabled) {
+export const toggleBodyScroll = (isDisabled) => {
+  if (isDisabled) {
     document.body.classList.add("disable-scroll");
   } else {
     document.body.classList.remove("disable-scroll");
@@ -67,3 +67,44 @@ const showPasswordActivation = () => {
   });
 };
 showPasswordActivation();
+
+
+const activateElementOnClick = () => {
+  const elements = document.querySelectorAll(".activateElementOnClick");
+  if(!elements.length) return;
+
+  elements.forEach(targetEl => {
+    const selectorEl = document.querySelector(`.${targetEl.getAttribute("data-open")}`);
+    if(!selectorEl) return;
+    targetEl.addEventListener("click", () => {
+      selectorEl.classList.add("active");
+      toggleBodyScroll(true);
+    });
+  });
+}; activateElementOnClick();
+
+const deactivateElementOnClick = () => {
+  const elements = document.querySelectorAll(".deactivateElementOnClick");
+  if(!elements.length) return;
+
+  elements.forEach(targetEl => {
+    const selectorEl = document.querySelector(`.${targetEl.getAttribute("data-close")}`);
+    if(!selectorEl) return;
+    targetEl.addEventListener("click", () => {
+      selectorEl.classList.remove("active");
+      toggleBodyScroll(false);
+    });
+  });
+}; deactivateElementOnClick();
+
+const stopEventPropagation = () => {
+  const elements = document.querySelectorAll(".stopPropagation");
+  if(!elements.length) return;
+
+  elements.forEach(elem => {
+    elem.addEventListener("click", (e) => {
+      e.stopPropagation();
+      e.preventDefault();
+    });
+  })
+}; stopEventPropagation();
