@@ -182,7 +182,7 @@
 }
 .menu-category {
   border-bottom: 1px solid
-  color-mix(in srgb, var(--color-white) 6%, transparent);
+    color-mix(in srgb, var(--color-white) 6%, transparent);
   &:last-child {
     border-bottom: none;
   }
