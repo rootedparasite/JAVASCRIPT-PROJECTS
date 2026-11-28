@@ -55,19 +55,37 @@
       "name": "Shop All Products",
       "short_name": "Shop",
       "url": "/shop",
-      "icons": [{ "src": "./assets/icons/shortcut-shop.jpg", "sizes": "96x96", "type": "image/jpg" }]
+      "icons": [
+        {
+          "src": "./assets/icons/shortcut-shop.jpg",
+          "sizes": "96x96",
+          "type": "image/jpg"
+        }
+      ]
     },
     {
       "name": "My Cart",
       "short_name": "Cart",
       "url": "/cart",
-      "icons": [{ "src": "./assets/icons/shortcut-cart.jpg", "sizes": "96x96", "type": "image/jpg" }]
+      "icons": [
+        {
+          "src": "./assets/icons/shortcut-cart.jpg",
+          "sizes": "96x96",
+          "type": "image/jpg"
+        }
+      ]
     },
     {
       "name": "Track My Order",
       "short_name": "Track",
       "url": "/track-order",
-      "icons": [{ "src": "./assets/icons/shortcut-track.jpg", "sizes": "96x96", "type": "image/jpg" }]
+      "icons": [
+        {
+          "src": "./assets/icons/shortcut-track.jpg",
+          "sizes": "96x96",
+          "type": "image/jpg"
+        }
+      ]
     }
   ]
 }
