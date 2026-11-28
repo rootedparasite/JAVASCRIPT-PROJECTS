@@ -1,5 +1,6 @@
 import { activateElementOnMouseover } from "../utilities/functions.js";
 import { mobileMenuManager } from "./mobileMenu.js";
+import { userCredentialManager } from "./userCredentials.js";
 
 // This function creates and appends a feature card inside the navbar dropdown.
 const renderDropdownFeatureCard = (appendContainerEl, top, center, bottom, btn) => {
@@ -100,4 +101,5 @@ export const headerManager = (data) => {
   renderNavbarLinks(data[0].navbar_links);
   activateElementOnMouseover();
   mobileMenuManager(data[0].navbar_links);
+  userCredentialManager();
 };
