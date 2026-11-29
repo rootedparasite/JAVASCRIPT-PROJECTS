@@ -150,7 +150,7 @@
               <i class="ti ti-user-circle"></i>
               <p class="name">Account</p>
             </button>
-            <button class="wishlist-button">
+            <button class="wishlist-button activateElementOnClick closeDropdownOnBodyClick" data-open="wishlist-container" data-selector="wishlist-container">
               <i class="ti ti-heart"></i>
               <p class="name">Wishlist</p>
             </button>
@@ -276,7 +276,7 @@
           <div class="menu-wrapper">
             <!-- QUICK ACTIONS (top, fixed) -->
             <div class="menu-actions">
-              <a href="/account" class="menu-action">
+              <button class="menu-action activateElementOnClick" data-open="userCredentials-container" data-bodyScroll="true">
                 <div class="menu-action__icon">
                   <i class="ti ti-user"></i>
                 </div>
@@ -284,8 +284,8 @@
                   <span class="menu-action__label">My Account</span>
                   <span class="menu-action__sub">Sign in / Register</span>
                 </div>
-              </a>
-              <a href="/wishlist" class="menu-action">
+              </button>
+              <button class="menu-action">
                 <div class="menu-action__icon">
                   <i class="ti ti-heart"></i>
                   <span class="menu-action__badge">3</span>
@@ -294,7 +294,7 @@
                   <span class="menu-action__label">Wishlist</span>
                   <span class="menu-action__sub">3 saved items</span>
                 </div>
-              </a>
+              </button>
             </div>
             <div class="menu-header">
               <h2 class="menu-heading">
@@ -572,6 +572,218 @@
   </div>
 </div>
 <!--* CART CONTAINER END HERE -->
+    <!--* WISHLIST CONTAINER START -->
+    <!--* WISHLIST CONTAINER START HERE -->
+<div class="wishlist-container">
+  <div class="wishlist-wrapper">
+
+    <!--* WISHLIST HEADER START -->
+    <div class="wishlist-header">
+      <div class="wishlist-header__content">
+        <span>My Wishlist</span>
+        <small>4 Items</small>
+      </div>
+
+      <button class="wishlist-close-btn deactivateElementOnClick" data-close="wishlist-container">
+        <i class="ti ti-x"></i>
+      </button>
+    </div>
+    <!--* WISHLIST HEADER END -->
+
+
+    <!--* WISHLIST PRODUCTS START -->
+    <div class="wishlist-products">
+
+      <!--* WISHLIST PRODUCT -->
+      <div class="wishlist-product">
+
+        <div class="wishlist-product__image">
+          <img src="images/product-1.jpg" alt="Classic Black Hoodie">
+        </div>
+
+        <div class="wishlist-product__content">
+
+          <div class="wishlist-product__info">
+            <h3>Classic Black Hoodie</h3>
+            <span>Men's Collection</span>
+            <strong>$49.99</strong>
+          </div>
+
+          <div class="wishlist-product__actions">
+
+            <button class="wishlist-add-cart-btn">
+              <i class="ti ti-shopping-cart"></i>
+              Add To Cart
+            </button>
+
+            <button class="wishlist-remove-btn">
+              <i class="ti ti-trash"></i>
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+      <!--* WISHLIST PRODUCT END -->
+
+
+      <!--* WISHLIST PRODUCT -->
+      <div class="wishlist-product">
+
+        <div class="wishlist-product__image">
+          <img src="images/product-2.jpg" alt="Premium White Shirt">
+        </div>
+
+        <div class="wishlist-product__content">
+
+          <div class="wishlist-product__info">
+            <h3>Premium White Shirt</h3>
+            <span>Men's Collection</span>
+            <strong>$39.99</strong>
+          </div>
+
+          <div class="wishlist-product__actions">
+
+            <button class="wishlist-add-cart-btn">
+              <i class="ti ti-shopping-cart"></i>
+              Add To Cart
+            </button>
+
+            <button class="wishlist-remove-btn">
+              <i class="ti ti-trash"></i>
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+      <!--* WISHLIST PRODUCT END -->
+
+
+      <!--* WISHLIST PRODUCT -->
+      <div class="wishlist-product">
+
+        <div class="wishlist-product__image">
+          <img src="images/product-3.jpg" alt="Minimal Black Sneakers">
+        </div>
+
+        <div class="wishlist-product__content">
+
+          <div class="wishlist-product__info">
+            <h3>Minimal Black Sneakers</h3>
+            <span>Footwear</span>
+            <strong>$79.99</strong>
+          </div>
+
+          <div class="wishlist-product__actions">
+
+            <button class="wishlist-add-cart-btn">
+              <i class="ti ti-shopping-cart"></i>
+              Add To Cart
+            </button>
+
+            <button class="wishlist-remove-btn">
+              <i class="ti ti-trash"></i>
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+      <!--* WISHLIST PRODUCT END -->
+
+
+      <!--* WISHLIST PRODUCT -->
+      <div class="wishlist-product">
+
+        <div class="wishlist-product__image">
+          <img src="images/product-4.jpg" alt="Classic Watch">
+        </div>
+
+        <div class="wishlist-product__content">
+
+          <div class="wishlist-product__info">
+            <h3>Classic Black Watch</h3>
+            <span>Accessories</span>
+            <strong>$99.99</strong>
+          </div>
+
+          <div class="wishlist-product__actions">
+
+            <button class="wishlist-add-cart-btn">
+              <i class="ti ti-shopping-cart"></i>
+              Add To Cart
+            </button>
+
+            <button class="wishlist-remove-btn">
+              <i class="ti ti-trash"></i>
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+      <!--* WISHLIST PRODUCT END -->
+
+
+      <!--* EMPTY WISHLIST STATE -->
+      <div class="wishlist-empty">
+
+        <div class="wishlist-empty__icon">
+          <i class="ti ti-heart"></i>
+        </div>
+
+        <h3>Your Wishlist Is Empty</h3>
+
+        <p>
+          Save your favorite products here and come back whenever you're ready.
+        </p>
+
+      </div>
+      <!--* EMPTY WISHLIST STATE -->
+
+    </div>
+    <!--* WISHLIST PRODUCTS END -->
+
+
+    <!--* WISHLIST FOOTER START -->
+    <div class="wishlist-footer">
+
+      <div class="wishlist-footer__info">
+        <div>
+          <i class="ti ti-heart"></i>
+
+          <div>
+            <span>Saved Items</span>
+            <small>Your favorite products</small>
+          </div>
+        </div>
+
+        <strong>4 Items</strong>
+      </div>
+
+
+      <button class="wishlist-add-all-btn">
+        <span>Add All To Cart</span>
+        <i class="ti ti-shopping-cart-plus"></i>
+      </button>
+
+
+      <button class="wishlist-continue-btn">
+        Continue Shopping
+      </button>
+
+    </div>
+    <!--* WISHLIST FOOTER END -->
+
+  </div>
+</div>
+<!--* WISHLIST CONTAINER END HERE -->
+    <!--* WISHLIST CONTAINER END -->
     <script type="module" src="./scripts/main.js"></script>
   </body>
 </html>
