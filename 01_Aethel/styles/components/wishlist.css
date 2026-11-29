@@ -10,7 +10,7 @@
   overflow: hidden;
   transition: var(--transition-300ms);
   width: 0;
-  opacity: 0;
+  opacity: 1;
 
   &.active {
     width: 30rem;
@@ -611,10 +611,6 @@
 /* ================================= */
 
 @media screen and (max-width: 576px) {
-
-  .wishlist-container {
-    width: 100%;
-  }
 
   .wishlist-header {
     padding: 0 1rem;

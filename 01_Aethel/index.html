@@ -146,7 +146,7 @@
               <i class="ti ti-search"></i>
               <p class="name">Search</p>
             </button>
-            <button class="account-btn activateElementOnClick" data-open="userCredentials-container" data-bodyScroll="true">
+            <button class="account-btn activateElementOnClick closeDropdownOnBodyClick" data-open="userCredentials-container" data-bodyScroll="true" data-selector="userCredentials-container">
               <i class="ti ti-user-circle"></i>
               <p class="name">Account</p>
             </button>
@@ -285,7 +285,7 @@
                   <span class="menu-action__sub">Sign in / Register</span>
                 </div>
               </button>
-              <button class="menu-action">
+              <button class="menu-action activateElementOnClick closeDropdownOnBodyClick" data-open="wishlist-container" data-selector="wishlist-container">
                 <div class="menu-action__icon">
                   <i class="ti ti-heart"></i>
                   <span class="menu-action__badge">3</span>
