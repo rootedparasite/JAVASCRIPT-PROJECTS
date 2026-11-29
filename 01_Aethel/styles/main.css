@@ -11,3 +11,10 @@
 @import url("./components/cart.css");
 @import url("./components/wishlist.css");
 @import url("./components/footer.css");
+
+/*** PAGES */
+@import url("./pages/home.css");
+
+main {
+  margin: 7rem 0 0;
+}
