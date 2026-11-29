@@ -137,12 +137,12 @@
       <!--* NAVBAR START HERE -->
       <nav class="main-navbar">
         <div class="navbar-wrapper center">
-          <button id="open-sidemenu__btn"><i class="ti ti-menu-3"></i></button>
+          <button id="open-sidemenu__btn" data-selector="menu-container" data-iconDefaultClass="ti ti-menu-3" class="toggleElementWithIconChange"><i class="ti ti-menu-3"></i></button>
           <h1 class="logo"><a href="./index.html">AETHEL</a></h1>
           <ul class="navbar-links__wrapper">
           </ul>
           <div class="navbar-icons__container">
-            <button>
+            <button class="toggleElementWithIconChange" data-selector="search-container" data-iconDefaultClass="ti ti-search">
               <i class="ti ti-search"></i>
               <p class="name">Search</p>
             </button>
@@ -160,6 +160,116 @@
               <span class="cart-count">0</span>
             </button>
           </div>
+        <!--* SEARCH CONTAINER START HERE -->
+        <div class="search-container">
+          <div class="search-wrapper">
+            <!-- SEARCH INPUT -->
+            <div class="search-input__container">
+              <input type="search" placeholder="Search For Anything...">
+              <i class="ti ti-search"></i>
+            </div>
+            <!-- SEARCH RESULTS -->
+            <div class="search-results">
+              <!-- RESULTS HEADER -->
+              <div class="search-results__header">
+                <span>Search Results</span>
+                <small>12 Products Found</small>
+              </div>
+              <!-- PRODUCTS -->
+              <div class="search-products">
+                <!-- PRODUCT -->
+                <div class="search-product">
+                  <div class="search-product__image">
+                    <img src="images/product-1.jpg" alt="Classic Black Hoodie">
+                  </div>
+                  <div class="search-product__content">
+                    <h4>Classic Black Hoodie</h4>
+                    <span>Men's Collection</span>
+                    <strong>$49.99</strong>
+                  </div>
+                  <i class="ti ti-arrow-up-right"></i>
+                </div>
+                <!-- PRODUCT -->
+                <div class="search-product">
+                  <div class="search-product__image">
+                    <img src="images/product-2.jpg" alt="Premium White Shirt">
+                  </div>
+                  <div class="search-product__content">
+                    <h4>Premium White Shirt</h4>
+                    <span>Men's Collection</span>
+                    <strong>$39.99</strong>
+                  </div>
+                
+                  <i class="ti ti-arrow-up-right"></i>
+                </div>
+              
+                <!-- PRODUCT -->
+                <div class="search-product">
+                  <div class="search-product__image">
+                    <img src="images/product-3.jpg" alt="Minimal Leather Bag">
+                  </div>
+                
+                  <div class="search-product__content">
+                    <h4>Minimal Leather Bag</h4>
+                    <span>Accessories</span>
+                    <strong>$79.99</strong>
+                  </div>
+                
+                  <i class="ti ti-arrow-up-right"></i>
+                </div>
+              
+                <!-- PRODUCT -->
+                <div class="search-product">
+                  <div class="search-product__image">
+                    <img src="images/product-4.jpg" alt="Oversized Black T-Shirt">
+                  </div>
+                
+                  <div class="search-product__content">
+                    <h4>Oversized Black T-Shirt</h4>
+                    <span>New Arrivals</span>
+                    <strong>$29.99</strong>
+                  </div>
+                
+                  <i class="ti ti-arrow-up-right"></i>
+                </div>
+              
+                <!-- PRODUCT -->
+                <div class="search-product">
+                  <div class="search-product__image">
+                    <img src="images/product-5.jpg" alt="Classic White Sneakers">
+                  </div>
+                
+                  <div class="search-product__content">
+                    <h4>Classic White Sneakers</h4>
+                    <span>Footwear</span>
+                    <strong>$89.99</strong>
+                  </div>
+                
+                  <i class="ti ti-arrow-up-right"></i>
+                </div>
+              
+                <!-- PRODUCT -->
+                <div class="search-product">
+                  <div class="search-product__image">
+                    <img src="images/product-6.jpg" alt="Premium Watch">
+                  </div>
+                
+                  <div class="search-product__content">
+                    <h4>Premium Minimal Watch</h4>
+                    <span>Accessories</span>
+                    <strong>$119.99</strong>
+                  </div>
+                
+                  <i class="ti ti-arrow-up-right"></i>
+                </div>
+              
+              </div>
+            
+            </div>
+          
+          </div>
+        </div>
+        <!--* SEARCH CONTAINER END HERE -->
         </div>
         <!--* SIDEMENU START HERE -->
         <div class="menu-container">

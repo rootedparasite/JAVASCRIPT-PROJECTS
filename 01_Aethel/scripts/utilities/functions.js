@@ -108,3 +108,26 @@ const stopEventPropagation = () => {
     });
   })
 }; stopEventPropagation();
+
+const toggleElementWithIconChange = () => {
+  const elements = document.querySelectorAll(".toggleElementWithIconChange");
+  console.log(elements)
+  if(!elements.length) return
+  
+  elements.forEach(targetEl => {
+    const selectorEl = document.querySelector(`.${targetEl.getAttribute("data-selector")}`);
+    const iconEl = targetEl.querySelector("i");
+    const iconDefaultClass = targetEl.getAttribute("data-iconDefaultClass");
+    if(!selectorEl || !iconEl || !iconDefaultClass) return;
+
+    targetEl.addEventListener("click", () => {
+      if(!selectorEl.classList.contains("active")) {
+        iconEl.className = "ti ti-x";
+        selectorEl.classList.add("active");
+      } else {
+        iconEl.className = iconDefaultClass;
+        selectorEl.classList.remove("active");
+      }
+    });
+  });
+}; toggleElementWithIconChange();

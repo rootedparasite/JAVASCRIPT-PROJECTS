@@ -1,20 +1,3 @@
-const toggleMobileMenu = () => {
-  const menuButtonEl = document.querySelector("#open-sidemenu__btn");
-  const buttonIconEl = menuButtonEl.querySelector("i");
-  const menuEl = document.querySelector(".menu-container");
-  if (!menuButtonEl || !menuEl || !buttonIconEl) return;
-
-  menuButtonEl.addEventListener("click", () => {
-    if (!menuEl.classList.contains("active")) {
-      buttonIconEl.className = "ti ti-x";
-      menuEl.classList.add("active");
-    } else {
-      buttonIconEl.className = "ti ti-menu-3";
-      menuEl.classList.remove("active");
-    }
-  });
-};
-
 const closePreviousAllMenu = (elements) => {
   elements.forEach((targetEl) => {
     const selectorEl = document.querySelector(
@@ -107,5 +90,4 @@ const renderMobileMenuLink = (data) => {
 export const mobileMenuManager = (data) => {
   renderMobileMenuLink(data);
   activeDropdownMenu();
-  toggleMobileMenu();
 };
