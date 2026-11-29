@@ -131,3 +131,25 @@ const toggleElementWithIconChange = () => {
     });
   });
 }; toggleElementWithIconChange();
+
+
+const closeDropdownOnBodyClick = () => {
+  const elements = document.querySelectorAll(".closeDropdownOnBodyClick");
+  if(!elements.length) return;
+
+  document.addEventListener("click", (e) => {
+    elements.forEach(targetEl => {
+      const selectorEl = document.querySelector(`.${targetEl.getAttribute("data-selector")}`);
+      const iconEl = targetEl.querySelector("i");
+      const iconDefaultClass = targetEl.getAttribute("data-iconDefaultClass") || false;
+      if(!selectorEl || !iconEl) return;
+
+      if(!targetEl.contains(e.target) && !selectorEl.contains(e.target)) {
+        selectorEl.classList.remove("active");
+        if(iconDefaultClass) {
+          iconEl.classList = iconDefaultClass;
+        }
+      }
+    })
+  }, true);
+}; closeDropdownOnBodyClick();
