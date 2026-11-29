@@ -146,7 +146,7 @@
               <i class="ti ti-search"></i>
               <p class="name">Search</p>
             </button>
-            <button class="account-btn activateElementOnClick" data-open="userCredentials-container">
+            <button class="account-btn activateElementOnClick" data-open="userCredentials-container" data-bodyScroll="true">
               <i class="ti ti-user-circle"></i>
               <p class="name">Account</p>
             </button>
@@ -154,7 +154,7 @@
               <i class="ti ti-heart"></i>
               <p class="name">Wishlist</p>
             </button>
-            <button>
+            <button class="activateElementOnClick closeDropdownOnBodyClick" data-open="cart-container" data-selector="cart-container">
               <i class="ti ti-shopping-cart"></i>
               <p class="name">Cart</p>
               <span class="cart-count">0</span>
@@ -353,6 +353,225 @@
       </div>
     </div>
     <!--* USER CREDENTIALS CONTAINER END -->
+    <!--* CART CONTAINER START HERE -->
+<div class="cart-container">
+  <div class="cart-wrapper">
+
+    <!--* CART HEADER START -->
+    <div class="cart-header">
+
+      <div class="cart-header__content">
+        <span>Your Cart</span>
+        <small>3 Items</small>
+      </div>
+
+      <button class="cart-close-btn deactivateElementOnClick" data-close="cart-container">
+        <i class="ti ti-x"></i>
+      </button>
+
+    </div>
+    <!--* CART HEADER END -->
+
+
+    <!--* CART PRODUCTS SECTION START -->
+    <div class="cart-products">
+
+      <!-- PRODUCT CARD -->
+      <div class="cart-product">
+
+        <div class="cart-product__image">
+          <img src="images/product-1.jpg" alt="Classic Black Hoodie">
+        </div>
+
+        <div class="cart-product__content">
+
+          <div class="cart-product__info">
+            <h3>Classic Black Hoodie</h3>
+            <span>Black / Large</span>
+            <strong>$49.99</strong>
+          </div>
+
+          <div class="cart-product__actions">
+
+            <div class="cart-product__quantity">
+              <button>
+                <i class="ti ti-minus"></i>
+              </button>
+
+              <span>1</span>
+
+              <button>
+                <i class="ti ti-plus"></i>
+              </button>
+            </div>
+
+            <button class="cart-product__remove">
+              <i class="ti ti-trash"></i>
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- PRODUCT CARD -->
+      <div class="cart-product">
+
+        <div class="cart-product__image">
+          <img src="images/product-2.jpg" alt="Premium White Shirt">
+        </div>
+
+        <div class="cart-product__content">
+
+          <div class="cart-product__info">
+            <h3>Premium White Shirt</h3>
+            <span>White / Medium</span>
+            <strong>$39.99</strong>
+          </div>
+
+          <div class="cart-product__actions">
+
+            <div class="cart-product__quantity">
+              <button>
+                <i class="ti ti-minus"></i>
+              </button>
+
+              <span>2</span>
+
+              <button>
+                <i class="ti ti-plus"></i>
+              </button>
+            </div>
+
+            <button class="cart-product__remove">
+              <i class="ti ti-trash"></i>
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- PRODUCT CARD -->
+      <div class="cart-product">
+
+        <div class="cart-product__image">
+          <img src="images/product-3.jpg" alt="Minimal Leather Bag">
+        </div>
+
+        <div class="cart-product__content">
+
+          <div class="cart-product__info">
+            <h3>Minimal Leather Bag</h3>
+            <span>Black</span>
+            <strong>$79.99</strong>
+          </div>
+
+          <div class="cart-product__actions">
+
+            <div class="cart-product__quantity">
+              <button>
+                <i class="ti ti-minus"></i>
+              </button>
+
+              <span>1</span>
+
+              <button>
+                <i class="ti ti-plus"></i>
+              </button>
+            </div>
+
+            <button class="cart-product__remove">
+              <i class="ti ti-trash"></i>
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!--* EMPTY CART STATE -->
+      <div class="cart-empty">
+
+        <div class="cart-empty__icon">
+          <i class="ti ti-shopping-cart"></i>
+        </div>
+
+        <h3>Your Cart Is Empty</h3>
+
+        <p>
+          Looks like you haven't added anything to your cart yet.
+        </p>
+
+      </div>
+
+    </div>
+    <!--* CART PRODUCTS SECTION END -->
+
+
+    <!--* CART FOOTER START -->
+    <div class="cart-footer">
+
+      <!-- DELIVERY -->
+      <div class="cart-delivery">
+        <div>
+          <i class="ti ti-truck"></i>
+
+          <div>
+            <span>Delivery</span>
+            <small>Standard delivery</small>
+          </div>
+        </div>
+
+        <strong>$2.00</strong>
+      </div>
+
+
+      <!-- TOTALS -->
+      <div class="cart-summary">
+
+        <div class="cart-summary__row">
+          <span>Products Total</span>
+          <strong>$219.96</strong>
+        </div>
+
+        <div class="cart-summary__row">
+          <span>Delivery</span>
+          <strong>$2.00</strong>
+        </div>
+
+        <div class="cart-summary__total">
+          <span>Total</span>
+          <strong>$221.96</strong>
+        </div>
+
+      </div>
+
+
+      <!-- CHECKOUT BUTTON -->
+      <button class="cart-checkout-btn">
+        Continue To Checkout
+        <i class="ti ti-arrow-right"></i>
+      </button>
+
+
+      <!-- CONTINUE SHOPPING -->
+      <button class="cart-continue-btn">
+        Continue Shopping
+      </button>
+
+    </div>
+    <!--* CART FOOTER END -->
+
+  </div>
+</div>
+<!--* CART CONTAINER END HERE -->
     <script type="module" src="./scripts/main.js"></script>
   </body>
 </html>

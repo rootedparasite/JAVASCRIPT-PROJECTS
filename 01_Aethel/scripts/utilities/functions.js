@@ -75,10 +75,13 @@ const activateElementOnClick = () => {
 
   elements.forEach(targetEl => {
     const selectorEl = document.querySelector(`.${targetEl.getAttribute("data-open")}`);
+    const bodyScroll = targetEl.getAttribute("data-bodyScroll") === "true";
     if(!selectorEl) return;
     targetEl.addEventListener("click", () => {
       selectorEl.classList.add("active");
-      toggleBodyScroll(true);
+      if(bodyScroll) {
+        toggleBodyScroll(true);
+      }
     });
   });
 }; activateElementOnClick();
@@ -146,10 +149,11 @@ const closeDropdownOnBodyClick = () => {
 
       if(!targetEl.contains(e.target) && !selectorEl.contains(e.target)) {
         selectorEl.classList.remove("active");
+        toggleBodyScroll(false);
         if(iconDefaultClass) {
           iconEl.classList = iconDefaultClass;
         }
       }
-    })
+    });
   }, true);
 }; closeDropdownOnBodyClick();
