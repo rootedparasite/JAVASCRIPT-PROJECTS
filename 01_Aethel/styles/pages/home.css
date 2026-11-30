@@ -112,6 +112,21 @@
 
 /*** HERO SECTION END */
 
+/**** COLLECTIONS SECTION START */
+
+.colletion-section {
+  padding: 3rem 0 0;
+}
+.collection-heading {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+
+/**** COLLECTIONS SECTION END */
+
 
 @media screen and (width <= 898px) {
   .hero-section {

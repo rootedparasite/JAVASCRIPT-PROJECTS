@@ -149,7 +149,6 @@ const closeDropdownOnBodyClick = () => {
 
       if(!targetEl.contains(e.target) && !selectorEl.contains(e.target)) {
         selectorEl.classList.remove("active");
-        toggleBodyScroll(false);
         if(iconDefaultClass) {
           iconEl.classList = iconDefaultClass;
         }
