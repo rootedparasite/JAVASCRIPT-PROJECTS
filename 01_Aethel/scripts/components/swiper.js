@@ -1,4 +1,6 @@
-var swiper = new Swiper(".mySwiper", {
+let swiper;
+
+swiper = new Swiper(".mySwiper", {
   slidesPerView: 3,
   spaceBetween: 30,
   pagination: {
