@@ -117,21 +117,105 @@
 .colletion-section {
   padding: 3rem 0 0;
 }
-.collection-heading {
-  text-align: center;
-  font-size: 2rem;
-  font-weight: 800;
-  letter-spacing: 1px;
+.collections-headings__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   margin: 0 0 1.5rem;
+  padding: 0 1rem;
+}
+.collection-heading {
+  font-size: 1.6rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.collections-buttons__container {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+
+  & button {
+    height: 2.5rem;
+    width: 2.5rem;
+    background: var(--color-black);
+    border-radius: 8px;
+    border: 2px solid var(--color-black);
+    color: var(--color-white);
+    transition: var(--transition-700ms);
+    font-size: 1.5rem;
+
+    &:hover {
+      color: var(--color-black);
+      background-color: transparent;
+    }
+  }
+}
+.collection-slide {
+  padding: 1rem;
+  background: var(--color-light-1);
+  border-radius: 1rem;
+  cursor: pointer;
+  border: 2px solid var(--color-light);
+
+  &:hover {
+    & img {
+      transform: scale(1.1);
+    }
+    & a {
+      color: var(--color-black-6);
+
+      & i {
+        transform: translateX(.5rem) rotate(-25deg);
+      }
+    }
+  }
+}
+.collection-img__container {
+  overflow: hidden;
+  border-radius: 1rem;
+  height: 14rem;
+  & img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition-1200ms);
+  }
+}
+.collection-name {
+  color: var(--color-black);
+  font-weight: 800;
+  margin: 1rem 0 .5rem;
+  padding: 0 0 0 .5rem;
+}
+.collection-btn {
+  color: var(--color-black);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: .3rem;
+  padding: 0 0 0 .5rem;
+  position: relative;
+
+  &:hover {
+    color: var(--color-black-6);
+  }
+  & i {
+    color: var(--color-black);
+    font-weight: 800;
+  }
 }
 
 
 /**** COLLECTIONS SECTION END */
 
 
+
 @media screen and (width <= 898px) {
   .hero-section {
     height: 30rem;
+  }
+  .collection-img__container {
+    height: 12rem;
   }
 }
 

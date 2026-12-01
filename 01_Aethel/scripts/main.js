@@ -1,6 +1,7 @@
 import "./components/swiper.js";
 import { headerManager } from "./components/header.js";
 import { toggleBodyScroll } from "./utilities/functions.js";
+import { homePageManager } from "./pages/home.js";
 
 // * This function hide loading screen and enable body scroll
 const hideLoadingScreen = () => {
@@ -42,6 +43,7 @@ const hideLoadingScreen = () => {
 
     const data = await response.json();
     headerManager(data);
+    homePageManager(data);
     hideLoadingScreen();
   } catch (err) {
     console.error(err);
