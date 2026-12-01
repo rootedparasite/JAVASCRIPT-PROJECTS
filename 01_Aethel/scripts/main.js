@@ -1,3 +1,4 @@
+import "./components/swiper.js";
 import { headerManager } from "./components/header.js";
 import { toggleBodyScroll } from "./utilities/functions.js";
 

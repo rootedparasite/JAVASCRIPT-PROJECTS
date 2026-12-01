@@ -1,3 +1,6 @@
+/** SWIPER */
+@import url("https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css");
+
 /*** BASE */
 @import url("./base/variables.css");
 @import url("./base/reset.css");
@@ -10,7 +13,9 @@
 @import url("./components/userCredentials.css");
 @import url("./components/cart.css");
 @import url("./components/wishlist.css");
+@import url("./components/swiper.css");
 @import url("./components/footer.css");
+
 
 /*** PAGES */
 @import url("./pages/home.css");

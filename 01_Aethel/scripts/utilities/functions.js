@@ -114,7 +114,6 @@ const stopEventPropagation = () => {
 
 const toggleElementWithIconChange = () => {
   const elements = document.querySelectorAll(".toggleElementWithIconChange");
-  console.log(elements)
   if(!elements.length) return
   
   elements.forEach(targetEl => {

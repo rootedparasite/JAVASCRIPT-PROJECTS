@@ -94,6 +94,49 @@
         "name": "Sale",
         "haveChilds": false
       }
+    ],
+
+    "collections": [
+      {
+        "id": "audio-excellence",
+        "name": "Audio Excellence",
+        "img": "./assets/collections/collection-1.webp"
+      },
+      {
+        "id": "smart-home",
+        "name": "Smart Home",
+        "img": "./assets/collections/collection-2.webp"
+      },
+      {
+        "id": "mobile-essentials",
+        "name": "Mobile Essentials",
+        "img": "./assets/collections/collection-3.webp"
+      },
+      {
+        "id": "workspaces",
+        "name": "Workspaces",
+        "img": "./assets/collections/collection-4.webp"
+      },
+      {
+        "id": "sound",
+        "name": "Sound",
+        "img": "./assets/collections/collection-5.webp"
+      },
+      {
+        "id": "tech",
+        "name": "Tech",
+        "img": "./assets/collections/collection-6.webp"
+      },
+      {
+        "id": "home",
+        "name": "Home",
+        "img": "./assets/collections/collection-7.webp"
+      },
+      {
+        "id": "lifestyle",
+        "name": "Lifestyle",
+        "img": "./assets/collections/collection-8.webp"
+      }
     ]
   }
 ]
