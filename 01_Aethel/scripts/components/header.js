@@ -130,10 +130,71 @@ const renderNavbarLinks = (navlinks) => {
   });
 };
 
+const renderSearchResults = (products, renderContainer) => {
+  products.forEach(currentProduct => {
+    const {title, slug, thumbnail, category, price} = currentProduct;
+    const resultsProductEl = document.createElement("div");
+    resultsProductEl.id = slug;
+    resultsProductEl.className = "search-product";
+    resultsProductEl.innerHTML = `
+    <div class="search-product">
+      <div class="search-product__image">
+        <img src="${thumbnail}" alt="${title}">
+      </div>
+      <div class="search-product__content">
+        <h4>${title}</h4>
+        <span>${category}</span>
+        <strong>$${price}</strong>
+      </div>
+      <i class="ti ti-arrow-up-right"></i>
+    </div>
+    `;
+    renderContainer.appendChild(resultsProductEl)
+  });
+}
+
+const filterSearchResults = (products, userInput) => {
+  const renderContainerEl = document.querySelector(".search-products");
+  const resultsCountEl = document.querySelector(".search-results__header small");
+  if(!renderContainerEl) return;
+
+  renderContainerEl.innerHTML = ``;
+  let results = products.filter(currentProduct => {
+    if(currentProduct.title.toLowerCase().includes(userInput) || currentProduct.description.toLowerCase().includes(userInput)) {
+      return currentProduct;
+    }
+  });
+  renderSearchResults(results, renderContainerEl);
+
+  if(!resultsCountEl) return;
+  resultsCountEl.textContent = `${results.length} Products Found`;
+  
+  if(results.length < 1) {
+    renderContainerEl.textContent = `${userInput} not found`;
+  }
+}
+
+const searchManager = (products) => {
+  const searchInputEl = document.querySelector("#search-input");
+  const resultsContainerEl = document.querySelector(".search-results");
+  if(!searchInputEl || !resultsContainerEl) return;
+
+  searchInputEl.addEventListener("input", () => {
+    let filterUserInput = searchInputEl.value.trim().toLowerCase();
+    if(filterUserInput.length > 3) {
+      resultsContainerEl.classList.add("active");
+      filterSearchResults(products, filterUserInput)
+    } else {
+      resultsContainerEl.classList.remove("active");
+    }
+  });
+}
+
 // This function manages the header data and starts rendering the navbar.
 export const headerManager = (data) => {
   renderNavbarLinks(data[0].navbar_links);
   activateElementOnMouseover();
   mobileMenuManager(data[0].navbar_links);
   userCredentialManager();
+  searchManager(data[0].products);
 };

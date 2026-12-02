@@ -165,7 +165,7 @@
           <div class="search-wrapper">
             <!-- SEARCH INPUT -->
             <div class="search-input__container">
-              <input type="search" placeholder="Search For Anything...">
+              <input type="search" placeholder="Search For Anything..." id="search-input">
               <i class="ti ti-search"></i>
             </div>
             <!-- SEARCH RESULTS -->
@@ -177,96 +177,8 @@
               </div>
               <!-- PRODUCTS -->
               <div class="search-products">
-                <!-- PRODUCT -->
-                <div class="search-product">
-                  <div class="search-product__image">
-                    <img src="images/product-1.jpg" alt="Classic Black Hoodie">
-                  </div>
-                  <div class="search-product__content">
-                    <h4>Classic Black Hoodie</h4>
-                    <span>Men's Collection</span>
-                    <strong>$49.99</strong>
-                  </div>
-                  <i class="ti ti-arrow-up-right"></i>
-                </div>
-                <!-- PRODUCT -->
-                <div class="search-product">
-                  <div class="search-product__image">
-                    <img src="images/product-2.jpg" alt="Premium White Shirt">
-                  </div>
-                  <div class="search-product__content">
-                    <h4>Premium White Shirt</h4>
-                    <span>Men's Collection</span>
-                    <strong>$39.99</strong>
-                  </div>
-                
-                  <i class="ti ti-arrow-up-right"></i>
-                </div>
-              
-                <!-- PRODUCT -->
-                <div class="search-product">
-                  <div class="search-product__image">
-                    <img src="images/product-3.jpg" alt="Minimal Leather Bag">
-                  </div>
-                
-                  <div class="search-product__content">
-                    <h4>Minimal Leather Bag</h4>
-                    <span>Accessories</span>
-                    <strong>$79.99</strong>
-                  </div>
-                
-                  <i class="ti ti-arrow-up-right"></i>
-                </div>
-              
-                <!-- PRODUCT -->
-                <div class="search-product">
-                  <div class="search-product__image">
-                    <img src="images/product-4.jpg" alt="Oversized Black T-Shirt">
-                  </div>
-                
-                  <div class="search-product__content">
-                    <h4>Oversized Black T-Shirt</h4>
-                    <span>New Arrivals</span>
-                    <strong>$29.99</strong>
-                  </div>
-                
-                  <i class="ti ti-arrow-up-right"></i>
-                </div>
-              
-                <!-- PRODUCT -->
-                <div class="search-product">
-                  <div class="search-product__image">
-                    <img src="images/product-5.jpg" alt="Classic White Sneakers">
-                  </div>
-                
-                  <div class="search-product__content">
-                    <h4>Classic White Sneakers</h4>
-                    <span>Footwear</span>
-                    <strong>$89.99</strong>
-                  </div>
-                
-                  <i class="ti ti-arrow-up-right"></i>
-                </div>
-              
-                <!-- PRODUCT -->
-                <div class="search-product">
-                  <div class="search-product__image">
-                    <img src="images/product-6.jpg" alt="Premium Watch">
-                  </div>
-                
-                  <div class="search-product__content">
-                    <h4>Premium Minimal Watch</h4>
-                    <span>Accessories</span>
-                    <strong>$119.99</strong>
-                  </div>
-                
-                  <i class="ti ti-arrow-up-right"></i>
-                </div>
-              
               </div>
-            
             </div>
-      
           </div>
         </div>
         <!--* SEARCH CONTAINER END HERE -->
@@ -672,8 +584,172 @@
         <div class="large-banner__wrapper center"><img src="./assets/banners/large-banner.webp" alt=""></div>
       </section>
       <!--* lARGE BANNER SECTION END -->
+      <!--* PRODUCTS SECTION WITH ASIDE BANNER START -->
+      <section class="products-section__banner">
+        <div class="center products-wrapper__banner">
+          <div class="section-headings__container">
+            <h2 class="section-heading">JUST FOR YOU</h2>
+          </div>
+          <div class="products-with__bannerWrapper">
+            <div class="foryou-products__container">
+              <div class="foryou-products__wrapper renderProductsSectionWithAsideBanner" data-startWith="0" data-endWith="40">
+
+                </div>
+              </div>
+            </div>
+        </div>
+      </section>
+      <!--* PRODUCTS SECTION WITH ASIDE BANNER END -->
+      <!--* NEWSLETTER SECTION START -->
+      <section class="news-letter__section">
+        <div class="news-letter__wrapper">
+          <div class="newsletter-container">
+            <div class="newsletter__background">
+              <img src="assets/images/newsletter-banner.jpg" alt="Aethel Newsletter" />
+            </div>
+            <div class="newsletter__overlay"></div>
+            <div class="newsletter__content">
+              <span class="newsletter__eyebrow">
+                <span></span>
+                THE AETHEL JOURNAL
+                <span></span>
+              </span>
+              <h2 class="newsletter__title"> Stay in the <span>Inner Circle.</span></h2>
+              <p class="newsletter__description">Discover new collections, exclusive releases and private offerscurated specially for the AETHEL community.</p>
+              <form class="newsletter__form">
+                <div class="newsletter__input-wrapper">
+                  <i class="ti ti-mail"></i>
+                  <input type="email" placeholder="Enter your email address" aria-label="Email address" required />
+                </div>
+                <button type="submit" class="newsletter__button">
+                  <span>Subscribe</span>
+                  <i class="ti ti-arrow-up-right"></i>
+                </button>
+              </form>
+              <small class="newsletter__privacy"> By subscribing, you agree to receive updates from AETHEL.</small>
+            </div>
+            <div class="newsletter__orb newsletter__orb--one"></div>
+            <div class="newsletter__orb newsletter__orb--two"></div>
+          </div>
+        </div>
+      </section>
+      <!--* NEWSLETTER SECTION END -->
+      <!--* BLOGS SLIDING SECTION START -->
+      <section class="blogs-section">
+        <div class="center blogs-wrapper">
+          <div class="section-headings__container">
+            <h2 class="section-heading">LATEST NEWS</h2>
+            <div class="section-headings__btn">
+              <button class="section-blogs__prev"><i class="ti ti-arrow-narrow-left"></i></button>
+              <button class="section-blogs__next"><i class="ti ti-arrow-narrow-right"></i></button>
+            </div>
+          </div>
+          <div class="swiper mySwiper blogs-swiper__container">
+            <div class="swiper-wrapper blogs-slider__wrapper">
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--* BLOGS SLIDING SECTION END -->
     </main>
     <!--* MAIN END HERE -->
+    <!--* FOOTER SECTION START -->
+    <footer class="footer-section">
+      <div class="footer-wrapper">
+        <!--* FOOTER TOP -->
+        <div class="footer-top">
+          <!--* BRAND COLUMN -->
+          <div class="footer-brand">
+            <a href="#" class="footer-logo">AETHEL</a>
+            <p class="footer-tagline">Timeless pieces. Quiet luxury. Designed for those who value the details.</p>
+            <a href="#" class="footer-explore">Explore AETHEL<i class="ti ti-arrow-up-right"></i></a>
+          </div>
+          <!--* FOOTER NAVIGATION -->
+          <div class="footer-navigation">
+            <!--* SHOP -->
+            <div class="footer-column">
+              <h4 class="footer-column__title">Shop</h4>
+              <ul class="footer-links">
+                <li><a href="#">New Arrivals</a></li>
+                <li><a href="#">Collections</a></li>
+                <li><a href="#">Best Sellers</a></li>
+                <li><a href="#">Sale</a></li>
+              </ul>
+            </div>
+            <!--* COMPANY -->
+            <div class="footer-column">
+              <h4 class="footer-column__title">Company</h4>
+              <ul class="footer-links">
+                <li><a href="#">About Aethel</a></li>
+                <li><a href="#">Our Journal</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Careers</a></li>
+              </ul>
+            </div>
+            <!--* SUPPORT -->
+            <div class="footer-column">
+              <h4 class="footer-column__title">Support</h4>
+              <ul class="footer-links">
+                <li><a href="#">Shipping & Returns</a></li>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+              </ul>
+            </div>
+          </div>
+          <!--* CONTACT COLUMN -->
+          <div class="footer-contact">
+            <h4 class="footer-column__title">Stay Connected</h4>
+            <p class="footer-contact__text">Receive private offers, new collection announcements and stories from AETHEL. </p>
+            <a href="mailto:hello@aethel.com" class="footer-email"> hello@aethel.com<i class="ti ti-arrow-up-right"></i></a>
+            <!--* SOCIAL LINKS -->
+            <div class="footer-socials">
+              <a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="ti ti-brand-facebook"></i></a>
+              <a href="#" aria-label="Pinterest"><i class="ti ti-brand-pinterest"></i></a>
+              <a href="#" aria-label="Youtube"><i class="ti ti-brand-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <!--* DECORATIVE DIVIDER -->
+        <div class="footer-divider">
+          <span></span>
+        </div>
+        <!--* FOOTER CENTER CTA -->
+        <div class="footer-cta">
+          <div class="footer-cta__content">
+            <span class="footer-cta__eyebrow">AETHEL JOURNAL</span>
+            <h2>Less noise.<span>More meaning.</span></h2>
+            <p>Discover stories, inspiration and timeless perspectives from the world of AETHEL.</p>
+          </div>
+          <a href="#" class="footer-cta__button">
+            <span>Read Journal</span>
+            <i class="ti ti-arrow-up-right"></i>
+          </a>
+        </div>
+        <!--* DECORATIVE DIVIDER -->
+        <div class="footer-divider">
+          <span></span>
+        </div>
+        <!--* FOOTER BOTTOM -->
+        <div class="footer-bottom">
+          <p class="footer-copyright">© 2026 AETHEL. All rights reserved.</p>
+          <div class="footer-bottom__links">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Cookies</a>
+          </div>
+          <button class="footer-top__button" type="button">
+            <span>Back to top</span>
+            <i class="ti ti-arrow-up"></i>
+          </button>
+        </div>
+      </div>
+      <!--* DECORATIVE BACKGROUND ELEMENTS -->
+      <div class="footer-glow footer-glow--one"></div>
+      <div class="footer-glow footer-glow--two"></div>
+    </footer>
+    <!--* FOOTER SECTION END -->
     <script type="module" src="./scripts/main.js"></script>
   </body>
 </html>

@@ -1,7 +1,6 @@
 //~ Import Swiper
 import Swiper from "https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.mjs";
 
-
 //~ Collections Slider
 //~ Collections Slider
 var swiper = new Swiper(".collections-swiper", {
@@ -39,7 +38,7 @@ var swiper = new Swiper(".collections-swiper", {
 function initializeProductSlider(
   sliderSelector,
   nextButtonSelector,
-  prevButtonSelector
+  prevButtonSelector,
 ) {
   return new Swiper(sliderSelector, {
     slidesPerView: 4,
@@ -77,32 +76,54 @@ function initializeProductSlider(
   });
 }
 
-
 //~ New Arrivals Slider
 const newArrivalSlider = initializeProductSlider(
   ".products-sliding__newArrival",
   ".section-newArrival__next",
-  ".section-newArrival__prev"
+  ".section-newArrival__prev",
 );
-
 
 //~ Trending Products Slider
 const trendingProductsSlider = initializeProductSlider(
   ".products-sliding__trendingProducts",
   ".section-trending__next",
-  ".section-trending__prev"
+  ".section-trending__prev",
 );
-
 
 //~ Best Sellers Slider
 const bestSellersSlider = initializeProductSlider(
   ".products-sliding__bestSellersProducts",
   ".section-bestSellers__next",
-  ".section-bestSellers__prev"
+  ".section-bestSellers__prev",
 );
 
 const mosePoularSlider = initializeProductSlider(
   ".products-sliding__mostPopularProducts",
   ".section-mostPopular__next",
-  ".section-mostPopular__prev"
-)
+  ".section-mostPopular__prev",
+);
+
+var swiper = new Swiper('.blogs-swiper__container', {
+  slidesPerView: 3,
+  spaceBetween: 15,
+
+  navigation: {
+    nextEl: ".section-blogs__next",
+    prevEl: ".section-blogs__prev",
+  },
+  breakpoints: {
+      0: {
+        slidesPerView: 2,
+        spaceBetween: 5,
+      },
+      576: {
+        slidesPerView: 3,
+      },
+      890: {
+        slidesPerView: 4,
+      }
+
+    },
+});
+
+console.clear();
