@@ -155,3 +155,16 @@ const closeDropdownOnBodyClick = () => {
     });
   }, true);
 }; closeDropdownOnBodyClick();
+
+export const toggleToast = (message) => {
+  const toastEl = document.querySelector(".popup-toast");
+  if(!toastEl) return;
+  toastEl.textContent = message;
+  if(!toastEl.classList.contains("active")) {
+    setTimeout(() => {
+      toastEl.classList.remove("active")
+    }, 4000);
+    toastEl.classList.add("active");
+  }
+
+};

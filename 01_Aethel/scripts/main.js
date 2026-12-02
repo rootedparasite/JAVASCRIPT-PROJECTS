@@ -2,6 +2,7 @@ import { headerManager } from "./components/header.js";
 import { toggleBodyScroll } from "./utilities/functions.js";
 import { homePageManager } from "./pages/home.js";
 import "./components/swiper.js";
+import { cartManager } from "./components/cart.js";
 
 // * This function hide loading screen and enable body scroll
 const hideLoadingScreen = () => {
@@ -45,6 +46,7 @@ const hideLoadingScreen = () => {
     headerManager(data);
     homePageManager(data);
     hideLoadingScreen();
+    cartManager();
   } catch (err) {
     console.error(err);
   }

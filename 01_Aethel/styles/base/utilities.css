@@ -8,7 +8,6 @@
   transition: var(--transition-700ms);
   position: relative;
   padding: 0 4px;
-
   & i.transition-icon {
     transition: var(--transition-700ms);
   }
@@ -38,3 +37,118 @@
     }
   }
 }
+
+.popup-toast {
+  position: fixed;
+  top: 1.5rem;
+  right: 1.5rem;
+  z-index: 9999;
+  width: 22rem;
+  min-height: 4.5rem;
+  padding: 1rem 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  background: var(--color-white);
+  color: var(--body-text);
+  border: 1px solid var(--color-light-1);
+  border-radius: 0.75rem;
+  box-shadow: var(--box-shadow-mid);
+  font-family: var(--body-font);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(120%) scale(0.96);
+  transition:
+    opacity 500ms ease,
+    visibility 500ms ease,
+    transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+  overflow: hidden;
+}
+
+.popup-toast.active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0) scale(1);
+}
+.popup-toast::before {
+  content: "✓";
+  width: 2.35rem;
+  height: 2.35rem;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--body-text);
+  color: var(--color-white);
+  border-radius: 50%;
+  font-family: var(--heading-font);
+  font-size: 0.9rem;
+  font-weight: 700;
+  box-shadow: var(--box-shadow-superlight);
+}
+.popup-toast p {
+  margin: 0;
+  color: var(--body-text);
+  font-family: var(--body-font);
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+}
+.popup-toast::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 0.2rem;
+  background: var(--color-golden-light);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 3000ms linear;
+}
+.popup-toast.active::after {
+  transform: scaleX(1);
+}
+.popup-toast {
+  isolation: isolate;
+}
+.popup-toast span {
+  position: relative;
+  z-index: 2;
+}
+.popup-toast::marker {
+  display: none;
+}
+.popup-toast:hover {
+  transform: translateY(-0.2rem) scale(1.01);
+  box-shadow: var(--box-shadow-strong);
+}
+@media (max-width: 768px) {
+  .popup-toast {
+    top: 1rem;
+    right: 1rem;
+    width: calc(100% - 2rem);
+    max-width: 22rem;
+  }
+}
+@media (max-width: 480px) {
+  .popup-toast {
+    top: 0.75rem;
+    right: 0.75rem;
+    width: calc(100% - 1.5rem);
+    min-height: 4.25rem;
+    padding: 0.85rem 0.9rem;
+    gap: 0.7rem;
+    border-radius: 0.65rem;
+  }
+  .popup-toast::before {
+    width: 2.1rem;
+    height: 2.1rem;
+    font-size: 0.8rem;
+  }
+  .popup-toast p {
+    font-size: 0.78rem;
+  }
+}
+

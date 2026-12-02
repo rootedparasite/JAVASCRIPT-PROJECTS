@@ -1,3 +1,6 @@
+import { addToCartFunc } from "../components/cart.js";
+
+//~ Renders all collection items as Swiper slides inside the collections wrapper.
 const renderCollectionsSlides = (collections) => {
   const collectionsSliderWrapperEl = document.querySelector(".collections-wrapper");
   if(!collectionsSliderWrapperEl) return;
@@ -18,12 +21,13 @@ const renderCollectionsSlides = (collections) => {
   });
 };
 
+
+//~ Renders product data into product cards and appends them to the provided container.
 const renderProduct = (renderContainerEl, products) => {
   products.forEach(currentProduct => {
     let { id, title, slug, brand, category, price, discountedPrice, shortDescription, rating, sold, thumbnail} = currentProduct;
     if(title.length > 25) title = title.slice(0, 25) + "...";
     if(shortDescription.length > 40) shortDescription = shortDescription.slice(0, 50) + "...";
-
 
     const productSlide = document.createElement("div");
     productSlide.className = "product-slide swiper-slide";
@@ -76,10 +80,13 @@ const renderProduct = (renderContainerEl, products) => {
     </div>
   </article>
     `;
+    addToCartFunc(productSlide.querySelector(".product-card__quick-add"), currentProduct);
     renderContainerEl.appendChild(productSlide);
   });
 }
 
+
+//~ Finds all product sections, slices the required products according to their data attributes, and renders them.
 const renderProductsSection = (products) => {
   const elements = document.querySelectorAll(".renderProductsSectionWithAsideBanner");
   if(!elements.length) return;
@@ -92,6 +99,8 @@ const renderProductsSection = (products) => {
   });
 }
 
+
+//~ Renders the first 10 blog posts as Swiper slides inside the blogs slider wrapper.
 const renderBlogs = (blogs) => {
   const renderContainerEl = document.querySelector(".blogs-slider__wrapper");
   if(!renderContainerEl) return;
@@ -134,6 +143,8 @@ const renderBlogs = (blogs) => {
   })
 }
 
+
+//~ Main homepage manager that triggers all homepage rendering functions using the provided data.
 export const homePageManager = (data) => {
   renderCollectionsSlides(data[0].collections);
   renderProductsSection(data[0].products);

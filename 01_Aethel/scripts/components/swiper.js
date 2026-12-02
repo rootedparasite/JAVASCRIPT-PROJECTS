@@ -103,7 +103,7 @@ const mosePoularSlider = initializeProductSlider(
   ".section-mostPopular__prev",
 );
 
-var swiper = new Swiper('.blogs-swiper__container', {
+var swiper = new Swiper(".blogs-swiper__container", {
   slidesPerView: 3,
   spaceBetween: 15,
 
@@ -112,18 +112,17 @@ var swiper = new Swiper('.blogs-swiper__container', {
     prevEl: ".section-blogs__prev",
   },
   breakpoints: {
-      0: {
-        slidesPerView: 2,
-        spaceBetween: 5,
-      },
-      576: {
-        slidesPerView: 3,
-      },
-      890: {
-        slidesPerView: 4,
-      }
-
+    0: {
+      slidesPerView: 2,
+      spaceBetween: 5,
     },
+    576: {
+      slidesPerView: 3,
+    },
+    890: {
+      slidesPerView: 4,
+    },
+  },
 });
 
-console.clear();
+// console.clear();
