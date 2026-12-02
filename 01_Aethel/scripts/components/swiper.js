@@ -34,3 +34,75 @@ var swiper = new Swiper(".collections-swiper", {
     },
   },
 });
+
+//~ Products Sliders
+function initializeProductSlider(
+  sliderSelector,
+  nextButtonSelector,
+  prevButtonSelector
+) {
+  return new Swiper(sliderSelector, {
+    slidesPerView: 4,
+    spaceBetween: 5,
+
+    loop: true,
+
+    autoplay: {
+      delay: 3000,
+      disableOnInteraction: false,
+    },
+
+    navigation: {
+      nextEl: nextButtonSelector,
+      prevEl: prevButtonSelector,
+    },
+
+    breakpoints: {
+      0: {
+        slidesPerView: 2,
+      },
+
+      480: {
+        slidesPerView: 3,
+      },
+
+      768: {
+        slidesPerView: 3,
+      },
+
+      1024: {
+        slidesPerView: 4,
+      },
+    },
+  });
+}
+
+
+//~ New Arrivals Slider
+const newArrivalSlider = initializeProductSlider(
+  ".products-sliding__newArrival",
+  ".section-newArrival__next",
+  ".section-newArrival__prev"
+);
+
+
+//~ Trending Products Slider
+const trendingProductsSlider = initializeProductSlider(
+  ".products-sliding__trendingProducts",
+  ".section-trending__next",
+  ".section-trending__prev"
+);
+
+
+//~ Best Sellers Slider
+const bestSellersSlider = initializeProductSlider(
+  ".products-sliding__bestSellersProducts",
+  ".section-bestSellers__next",
+  ".section-bestSellers__prev"
+);
+
+const mosePoularSlider = initializeProductSlider(
+  ".products-sliding__mostPopularProducts",
+  ".section-mostPopular__next",
+  ".section-mostPopular__prev"
+)

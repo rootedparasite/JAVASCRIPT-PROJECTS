@@ -1,7 +1,7 @@
-import "./components/swiper.js";
 import { headerManager } from "./components/header.js";
 import { toggleBodyScroll } from "./utilities/functions.js";
 import { homePageManager } from "./pages/home.js";
+import "./components/swiper.js";
 
 // * This function hide loading screen and enable body scroll
 const hideLoadingScreen = () => {
